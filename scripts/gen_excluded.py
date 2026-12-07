@@ -32,5 +32,8 @@ def render(name: str, items: dict[str, list[str]]) -> str:
 if __name__ == "__main__":
     d = Path(sys.argv[1])
     items = excluded(d)
-    (d / "EXCLUDED.md").write_text(render(d.name, items))
+    out = d / "EXCLUDED.md"
+    old = out.read_text() if out.exists() else ""
+    kept = old[old.index("\n## Removed from the tree"):] if "\n## Removed from the tree" in old else ""
+    out.write_text(render(d.name, items) + kept)
     print(f"{d}: {len(items)} files excluded")

@@ -70,3 +70,12 @@ unchanged and are not shipped; they are third-party works and are not edited by 
 | `windmill.svg` | forbidden element <script> |
 | `xcp-ng.svg` | too large: 101571 bytes (limit 65536) |
 | `xen-orchestra.svg` | too large: 105663 bytes (limit 65536) |
+
+## Removed from the tree (licence)
+
+Not part of the Apache-2.0 collection by their own embedded metadata, so this public repository does not pass them on.
+
+| File | Reason |
+|---|---|
+| `svg.svg` | its metadata says CC-BY-NC-SA-2.5 (non-commercial) |
+| `endeavouros-linux.svg` | its metadata says CC-BY-4.0 (needs attribution we do not give); may come back with attribution in NOTICE |
