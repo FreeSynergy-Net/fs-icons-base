@@ -77,5 +77,5 @@ Not part of the Apache-2.0 collection by their own embedded metadata, so this pu
 
 | File | Reason |
 |---|---|
-| `svg.svg` | its metadata says CC-BY-NC-SA-2.5 (non-commercial) |
-| `endeavouros-linux.svg` | its metadata says CC-BY-4.0 (needs attribution we do not give); may come back with attribution in NOTICE |
+| `svg.svg` | its real licence is CC-BY-NC-SA-2.5 (non-commercial), not Apache-2.0; removed on 2026-12-07, still in the history before that commit |
+| `endeavouros-linux.svg` | its real licence is CC-BY-4.0, not Apache-2.0; removed on 2026-12-07, still in the history before that commit; may come back with attribution in NOTICE |
