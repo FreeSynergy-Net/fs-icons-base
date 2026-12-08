@@ -1,0 +1,323 @@
+# Names the FreeSynergy theme does not draw itself, taken unchanged from KDE Breeze Icons (LGPL-3.0-or-later).
+# `source_name` is the path inside Breeze. Never edit these files; our theme inherits this set.
+[set]
+id = "breeze-fill"
+name = "Breeze fill-in"
+kind = "icon-theme"
+version = "0.1.0"
+license = "LGPL-3.0-or-later"
+license_files = ["COPYING-ICONS", "COPYING.LESSER", "COPYING"]
+origin = "KDE Breeze Icons 6.32.0 (Fedora package breeze-icon-theme-6.32.0-1.fc45), https://invent.kde.org/frameworks/breeze-icons ; copyright (C) 2014 Uri Herrera and others"
+inherits = ["hicolor"]
+
+[[icon]]
+name = "computer"
+file = "scalable/devices/computer.svg"
+context = "devices"
+naming = "spec"
+source_name = "devices/22/computer.svg"
+meaning = "A computer."
+purpose = "A computer."
+purpose_de = "Ein Rechner."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "document-edit"
+file = "scalable/actions/document-edit.svg"
+context = "actions"
+naming = "common"
+source_name = "actions/22/document-edit.svg"
+meaning = "Edit."
+purpose = "Edit."
+purpose_de = "Bearbeiten."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "document-open-recent"
+file = "scalable/actions/document-open-recent.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/document-open-recent.svg"
+meaning = "Recently opened, history."
+purpose = "Recently opened, history."
+purpose_de = "Zuletzt geöffnet, Verlauf."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "go-down"
+file = "scalable/actions/go-down.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/go-down.svg"
+meaning = "Down."
+purpose = "Down."
+purpose_de = "Nach unten."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "preferences-system"
+file = "scalable/categories/preferences-system.svg"
+context = "categories"
+naming = "spec"
+source_name = "actions/22/configure.svg"
+meaning = "System settings."
+purpose = "System settings."
+purpose_de = "Einstellungen."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "starred"
+file = "scalable/status/starred.svg"
+context = "status"
+naming = "common"
+source_name = "status/22/starred.svg"
+meaning = "Marked as favourite."
+purpose = "Marked as favourite."
+purpose_de = "Als Favorit markiert."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "system-search"
+file = "scalable/actions/system-search.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/edit-find.svg"
+meaning = "Search."
+purpose = "Search."
+purpose_de = "Suchen."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "user-home"
+file = "scalable/places/user-home.svg"
+context = "places"
+naming = "spec"
+source_name = "actions/22/go-home.svg"
+meaning = "Home folder."
+purpose = "Home folder."
+purpose_de = "Persönlicher Ordner."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "view-list"
+file = "scalable/actions/view-list.svg"
+context = "actions"
+naming = "common"
+source_name = "actions/22/view-list-text.svg"
+meaning = "List view."
+purpose = "List view."
+purpose_de = "Listenansicht."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "application-x-zip"
+file = "scalable/mimetypes/application-x-zip.svg"
+context = "mimetypes"
+naming = "common"
+source_name = "mimetypes/22/application-zip.svg"
+meaning = "Zip archive."
+purpose = "Zip archive."
+purpose_de = "Zip-Archiv."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "document-new"
+file = "scalable/actions/document-new.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/document-new.svg"
+meaning = "New document."
+purpose = "New document."
+purpose_de = "Neues Dokument."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "document-send"
+file = "scalable/actions/document-send.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/document-send.svg"
+meaning = "Send a document."
+purpose = "Send a document."
+purpose_de = "Dokument senden."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "drive-removable-media"
+file = "scalable/devices/drive-removable-media.svg"
+context = "devices"
+naming = "spec"
+source_name = "devices/22/drive-removable-media.svg"
+meaning = "Removable drive."
+purpose = "Removable drive."
+purpose_de = "Wechseldatenträger."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "edit-delete"
+file = "scalable/actions/edit-delete.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/edit-delete.svg"
+meaning = "Delete."
+purpose = "Delete."
+purpose_de = "Löschen."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "folder-new"
+file = "scalable/actions/folder-new.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/folder-new.svg"
+meaning = "New folder."
+purpose = "New folder."
+purpose_de = "Neuer Ordner."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "text-html"
+file = "scalable/mimetypes/text-html.svg"
+context = "mimetypes"
+naming = "common"
+source_name = "mimetypes/22/text-html.svg"
+meaning = "HTML page."
+purpose = "HTML page."
+purpose_de = "HTML-Seite."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "view-sort-descending"
+file = "scalable/actions/view-sort-descending.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/view-sort-descending.svg"
+meaning = "Sort descending."
+purpose = "Sort descending."
+purpose_de = "Absteigend sortieren."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "freesynergy-chevron-right"
+file = "scalable/actions/freesynergy-chevron-right.svg"
+context = "actions"
+naming = "own"
+source_name = "actions/22/go-next.svg"
+meaning = "Chevron to the right: open, expand."
+purpose = "Chevron to the right: open, expand."
+purpose_de = "Winkel nach rechts: öffnen, aufklappen."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "freesynergy-chevron-up"
+file = "scalable/actions/freesynergy-chevron-up.svg"
+context = "actions"
+naming = "own"
+source_name = "actions/22/go-up.svg"
+meaning = "Chevron up: collapse."
+purpose = "Chevron up: collapse."
+purpose_de = "Winkel nach oben: einklappen."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "freesynergy-more"
+file = "scalable/actions/freesynergy-more.svg"
+context = "actions"
+naming = "own"
+source_name = "actions/22/overflow-menu.svg"
+meaning = "More actions."
+purpose = "More actions."
+purpose_de = "Weitere Aktionen."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "freesynergy-language"
+file = "scalable/actions/freesynergy-language.svg"
+context = "actions"
+naming = "own"
+source_name = "preferences/22/preferences-desktop-locale.svg"
+meaning = "Language."
+purpose = "Language."
+purpose_de = "Sprache."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "freesynergy-outline"
+file = "scalable/actions/freesynergy-outline.svg"
+context = "actions"
+naming = "own"
+source_name = "actions/22/view-list-tree.svg"
+meaning = "Outline, tree."
+purpose = "Outline, tree."
+purpose_de = "Gliederung, Baum."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "freesynergy-file-unknown"
+file = "scalable/mimetypes/freesynergy-file-unknown.svg"
+context = "mimetypes"
+naming = "own"
+source_name = "mimetypes/22/application-x-zerosize.svg"
+meaning = "File of unknown kind."
+purpose = "File of unknown kind."
+purpose_de = "Datei unbekannter Art."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "emblem-default"
+file = "scalable/status/emblem-default.svg"
+context = "status"
+naming = "spec"
+source_name = "actions/16/dialog-ok-apply.svg"
+meaning = "Default choice."
+purpose = "Default choice."
+purpose_de = "Voreinstellung."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "emblem-ok"
+file = "scalable/status/emblem-ok.svg"
+context = "status"
+naming = "common"
+source_name = "actions/16/dialog-ok-apply.svg"
+meaning = "Fine, confirmed."
+purpose = "Fine, confirmed."
+purpose_de = "In Ordnung, bestätigt."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
+name = "mail-inbox"
+file = "scalable/places/mail-inbox.svg"
+context = "places"
+naming = "common"
+source_name = "places/22/mail-folder-inbox.svg"
+meaning = "Inbox."
+purpose = "Inbox."
+purpose_de = "Posteingang."
+sizes = ["scalable"]
+status = "final"

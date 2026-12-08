@@ -1,0 +1,47 @@
+[Icon Theme]
+Name=Breeze fill-in
+Comment=Icons from KDE Breeze (LGPL-3.0-or-later) for names the FreeSynergy theme does not draw
+Inherits=hicolor
+Directories=scalable/actions,scalable/categories,scalable/devices,scalable/mimetypes,scalable/places,scalable/status
+
+[scalable/actions]
+Context=Actions
+Size=22
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/categories]
+Context=Categories
+Size=22
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/devices]
+Context=Devices
+Size=22
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/mimetypes]
+Context=MimeTypes
+Size=22
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/places]
+Context=Places
+Size=22
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[scalable/status]
+Context=Status
+Size=22
+MinSize=16
+MaxSize=512
+Type=Scalable

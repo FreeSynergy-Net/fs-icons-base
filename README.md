@@ -11,6 +11,7 @@ Each set lives in its own directory. The `manifest.toml` describes available set
 ```
 sets/<id>/            icon-theme sets (freedesktop Icon Theme Specification); icons.toml is the data source
   freesynergy-theme/  the FreeSynergy theme (drawn by the project)
+  breeze-fill/        KDE Breeze icons for the remaining names (LGPL-3.0-or-later)
 FreeSynergy/          legacy logos of the owner (MIT OR Apache-2.0), not yet migrated
 homarrlabs/           Homarr Labs Dashboard Icons (optional, Apache-2.0, trademark notice)
 cursor-sets/          cursors (origin to be confirmed)
@@ -24,6 +25,7 @@ docs/PLAN-revive.md   plan, inventory, decisions
 | ID | Name | Source | License |
 |---|---|---|---|
 | `freesynergy-theme` | FreeSynergy theme (`sets/freesynergy-theme/`) | drawn by the project | Apache-2.0 OR MIT |
+| `breeze-fill` | Names our theme does not draw (`sets/breeze-fill/`, inherited by it); unchanged files | KDE Breeze Icons 6.32.0, (C) 2014 Uri Herrera and others, [breeze-icons](https://invent.kde.org/frameworks/breeze-icons) | LGPL-3.0-or-later (`COPYING-ICONS`) |
 | `freesynergy-legacy` | FreeSynergy logos (legacy, `FreeSynergy/`) | owner (KalEl) | MIT OR Apache-2.0 |
 | `homarrlabs` | Homarr Labs Dashboard Icons (optional; logos are trademarks of their owners, for identification only) | [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons) | Apache-2.0 (`homarrlabs/LICENSE`, `homarrlabs/NOTICE`) |
 

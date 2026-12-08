@@ -12,13 +12,13 @@ license = "Apache-2.0 OR MIT"
 license_files = ["LICENSE-APACHE", "LICENSE-MIT"]
 origin = "Drawn by the FreeSynergy project; no shape taken from another set (ADR 0066, item 6)."
 grid = "24x24"
-inherits = ["hicolor"]
+inherits = ["breeze-fill", "hicolor"]
 
 [[icon]]
-name = "freesynergy-mail"
-file = "scalable/actions/freesynergy-mail.svg"
+name = "mail-message-new"
+file = "scalable/actions/mail-message-new.svg"
 context = "actions"
-naming = "own"
+naming = "common"
 source_name = "mail"
 meaning = "An envelope: e-mail address."
 purpose = "Mail address of a person or a message button."
@@ -29,10 +29,10 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
-name = "freesynergy-phone"
-file = "scalable/actions/freesynergy-phone.svg"
+name = "call-start"
+file = "scalable/actions/call-start.svg"
 context = "actions"
-naming = "own"
+naming = "common"
 source_name = "phone"
 meaning = "A handset: phone number."
 purpose = "Phone number of a person."
@@ -43,10 +43,10 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
-name = "freesynergy-person"
-file = "scalable/actions/freesynergy-person.svg"
-context = "actions"
-naming = "own"
+name = "avatar-default"
+file = "scalable/status/avatar-default.svg"
+context = "status"
+naming = "common"
 source_name = "person"
 meaning = "A head and shoulders: person, name."
 purpose = "A person or a name field."
@@ -57,10 +57,10 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
-name = "mark-location"
-file = "scalable/actions/mark-location.svg"
-context = "actions"
-naming = "common"
+name = "freesynergy-place"
+file = "scalable/places/freesynergy-place.svg"
+context = "places"
+naming = "own"
 source_name = "place"
 meaning = "A map pin: place, postal address."
 purpose = "A place or postal address."
@@ -365,8 +365,8 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
-name = "freesynergy-rename"
-file = "scalable/actions/freesynergy-rename.svg"
+name = "freesynergy-edit-rename"
+file = "scalable/actions/freesynergy-edit-rename.svg"
 context = "actions"
 naming = "own"
 source_name = "rename"
@@ -407,10 +407,10 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
-name = "freesynergy-sort"
-file = "scalable/actions/freesynergy-sort.svg"
+name = "view-sort-ascending"
+file = "scalable/actions/view-sort-ascending.svg"
 context = "actions"
-naming = "own"
+naming = "spec"
 source_name = "sort"
 meaning = "Two arrows, up and down: sort."
 purpose = "Change the sort order."
@@ -449,8 +449,8 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
-name = "freesynergy-details"
-file = "scalable/actions/freesynergy-details.svg"
+name = "freesynergy-view-details"
+file = "scalable/actions/freesynergy-view-details.svg"
 context = "actions"
 naming = "own"
 source_name = "details"

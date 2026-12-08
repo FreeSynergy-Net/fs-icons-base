@@ -1,7 +1,7 @@
 [Icon Theme]
 Name=FreeSynergy
 Comment=Line icons on a 24 x 24 grid, drawn by the FreeSynergy project
-Inherits=hicolor
+Inherits=breeze-fill,hicolor
 Directories=scalable/actions,scalable/apps,scalable/devices,scalable/mimetypes,scalable/places,scalable/status
 
 [scalable/actions]

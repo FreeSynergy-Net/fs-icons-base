@@ -12,4 +12,4 @@ license = "Apache-2.0 OR MIT"
 license_files = ["LICENSE-APACHE", "LICENSE-MIT"]
 origin = "Drawn by the FreeSynergy project; no shape taken from another set (ADR 0066, item 6)."
 grid = "24x24"
-inherits = ["hicolor"]
+inherits = ["breeze-fill", "hicolor"]

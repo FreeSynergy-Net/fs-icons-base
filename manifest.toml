@@ -40,6 +40,17 @@ license_files    = ["sets/freesynergy-theme/LICENSE-APACHE", "sets/freesynergy-t
 catalogue        = "sets/freesynergy-theme/icons.toml"
 builtin          = true
 
+[[set]]
+id               = "breeze-fill"
+name             = "Breeze fill-in"
+description      = "Unchanged KDE Breeze icons for the names the FreeSynergy theme does not draw (it inherits this set)"
+path             = "sets/breeze-fill"
+source           = "https://invent.kde.org/frameworks/breeze-icons"
+license          = "LGPL-3.0-or-later"
+license_files    = ["sets/breeze-fill/COPYING-ICONS", "sets/breeze-fill/COPYING.LESSER", "sets/breeze-fill/COPYING"]
+catalogue        = "sets/breeze-fill/icons.toml"
+builtin          = true
+
 # ── Cursor Sets ───────────────────────────────────────────────────────────────
 
 [[cursor_set]]
