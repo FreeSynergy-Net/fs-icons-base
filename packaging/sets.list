@@ -1,0 +1,4 @@
+# One line per package (`fs-blueprint package set`): KIND|FOLDER|SPDX|LICENCE-FILE[,...]|REQUIRES[,...]
+# Licences as in manifest.toml. Folders without index.theme (FreeSynergy, FreeSynergy-apps, FreeSynergy-playful, homarrlabs) are not sets of this command and not packaged.
+icons|sets/breeze-fill|LGPL-3.0-or-later|sets/breeze-fill/COPYING-ICONS,sets/breeze-fill/COPYING.LESSER,sets/breeze-fill/COPYING|
+icons|sets/freesynergy-theme|Apache-2.0 OR MIT|sets/freesynergy-theme/LICENSE-APACHE,sets/freesynergy-theme/LICENSE-MIT|fs-icons-breeze-fill
