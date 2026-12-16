@@ -7,7 +7,7 @@ kind = "icon-theme"
 version = "0.1.0"
 license = "LGPL-3.0-or-later"
 license_files = ["COPYING-ICONS", "COPYING.LESSER", "COPYING"]
-origin = "KDE Breeze Icons 6.32.0 (Fedora package breeze-icon-theme-6.32.0-1.fc45), https://invent.kde.org/frameworks/breeze-icons ; copyright (C) 2014 Uri Herrera and others"
+origin = "KDE Breeze Icons 6.32.0 (Fedora package breeze-icon-theme-6.32.0-1.fc45), https://invent.kde.org/frameworks/breeze-icons ; copyright (C) 2014 Uri Herrera and others ; the icon view-sort-ascending is from KDE Breeze Icons 6.33.0 (Fedora package breeze-icon-theme-6.33.0-1.fc45), byte-identical in the descending icon of both versions"
 inherits = ["hicolor"]
 
 [[icon]]
