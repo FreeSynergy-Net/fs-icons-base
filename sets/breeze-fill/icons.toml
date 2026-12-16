@@ -203,6 +203,18 @@ sizes = ["scalable"]
 status = "final"
 
 [[icon]]
+name = "view-sort-ascending"
+file = "scalable/actions/view-sort-ascending.svg"
+context = "actions"
+naming = "spec"
+source_name = "actions/22/view-sort-ascending.svg"
+meaning = "Sort ascending."
+purpose = "Sort ascending."
+purpose_de = "Aufsteigend sortieren."
+sizes = ["scalable"]
+status = "final"
+
+[[icon]]
 name = "view-sort-descending"
 file = "scalable/actions/view-sort-descending.svg"
 context = "actions"

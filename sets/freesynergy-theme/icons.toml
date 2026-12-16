@@ -421,6 +421,20 @@ variants = ["symbolic"]
 status = "draft-colour"
 
 [[icon]]
+name = "view-sort-descending"
+file = "scalable/actions/view-sort-descending.svg"
+context = "actions"
+naming = "spec"
+source_name = "sort"
+meaning = "Two arrows, down and up: sort descending, the mirror of view-sort-ascending."
+purpose = "Sort descending."
+purpose_de = "Absteigend sortieren."
+used_in = ["fs-files"]
+sizes = ["scalable"]
+variants = ["symbolic"]
+status = "draft-colour"
+
+[[icon]]
 name = "view-list-details"
 file = "scalable/actions/view-list-details.svg"
 context = "actions"
