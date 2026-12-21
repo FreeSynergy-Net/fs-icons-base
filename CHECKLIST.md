@@ -29,3 +29,5 @@
 - [ ] 21.12. Rename fs-icons to fs-icons-base · Icon repo renamed like the theme base; part of the icon package cleanup
 - [ ] 21.12. Repo fs-icons holds only our own set · 61 SVGs plus export with index.theme; homarrlabs is removed (licence read first, removal as its own reviewed commit); check the set on origin; IC-1: the set is pinned into fs-components, not copied. (started)
 - [ ] 21.12. Scan all icon SVGs for embedded licences · Not all 2757 SVGs were checked for embedded licence text; one scan tool must run before any icon package is built
+- [ ] 21.12. Bring the finished icon set to main · The finished icon set has been on a separate branch since 13.11.2026; it is not recorded as having reached main.
+- [ ] 21.12. Names of icon sets · The names of the icon sets are still to be decided. (decision needed)
