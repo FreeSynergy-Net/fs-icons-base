@@ -31,3 +31,21 @@
 - [ ] 21.12. Scan all icon SVGs for embedded licences · Not all 2757 SVGs were checked for embedded licence text; one scan tool must run before any icon package is built
 - [ ] 21.12. Bring the finished icon set to main · The finished icon set has been on a separate branch since 13.11.2026; it is not recorded as having reached main.
 - [ ] 21.12. Names of icon sets · The names of the icon sets are still to be decided. (decision needed)
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Capture (08.12.)
+- [ ] Find why the fs-draw canvas toolbar shows the same file icon for all six tools: check icon-name lookup against the fs-icons set.
+
+### Checks before V1 (8b)
+- [ ] Before V1: finish the six icon follow-ups S1 to S6 (app-id test, prepare.sh docs, aarch64 job, NoDisplay, Windows -x, AI line).
+
+### Rules and decisions of 27.11. (8a)
+- [ ] Fix the Git mode of 661 of 670 SVG resource files in fs-icons from 755 to 644, so the program-no-code gate stops flagging executables.
+
+### Scaffold and blueprint (2)
+- [ ] Make icons and styles data: an icon is a name (freedesktop Icon Naming), one shipped icon set, five shipped style sets; remove Glyph, IconKind and StyleId.
+- [ ] Keep only our own icon set in fs-icons (61 SVGs, index.theme); remove the homarrlabs set as its own reviewed commit after reading its licences.
+- [ ] Return endeavouros-linux.svg to NOTICE with proper attribution, if anyone needs it.
+- [ ] After v0.0.16, scan the homarrlabs SVGs for embedded licence notes, then move them to repo fs-icons-homarrlabs (the owner creates the repo).
+- [ ] Add the missing icons to the FreeSynergy set: freesynergy-duplicate, -history, -presence, -sample, -split-horizontal, -split-vertical, -detach, and missing S names.
